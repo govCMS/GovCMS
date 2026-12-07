@@ -118,7 +118,7 @@
         "drupal/tfa": "1.12.0",
         "drupal/token": "1.17.0",
         "drupal/twig_tweak": "3.4.2",
-        "drupal/username_enumeration_prevention": "1.4.0",
+        "drupal/username_enumeration_prevention": "1.5.0",
         "drupal/views_data_export": "1.10.0",
         "drupal/webform": "6.3.1",
         "drupal/workbench_access": "2.0.5",
