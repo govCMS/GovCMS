@@ -21,7 +21,7 @@
         "composer/installers": "^2.0",
         "cweagans/composer-patches": "^1.7",
         "drupal/address": "2.0.6",
-        "drupal/admin_toolbar": "3.6.3",
+        "drupal/admin_toolbar": "3.8.0",
         "drupal/anchor_link": "3.0.8",
         "drupal/better_exposed_filters": "7.2.0",
         "drupal/bigmenu": "2.1.0",
