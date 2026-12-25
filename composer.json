@@ -131,7 +131,7 @@
     "require-dev": {
         "drupal/core-dev": "^11.0",
         "drupal/httpav": "^1.3",
-        "drush/drush": "~13"
+        "drush/drush": "~15"
     },
     "replace": {
         "drupal/ban": "*",
